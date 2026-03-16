@@ -232,7 +232,7 @@ export default function ProofreadEditor() {
                 <div className="relative">
                   <div
                     ref={highlightRef}
-                    className="p-4 min-h-[500px] max-h-[700px] overflow-auto text-base leading-relaxed whitespace-pre-wrap break-words font-sans"
+                    className="p-4 min-h-[500px] max-h-[700px] overflow-auto text-base leading-relaxed whitespace-pre-wrap break-words font-sans text-gray-900"
                     onClick={handleHighlightClick}
                     dangerouslySetInnerHTML={{ __html: createHighlightedHTML() }}
                   />
@@ -251,7 +251,7 @@ export default function ProofreadEditor() {
                   onChange={(e) => setText(e.target.value)}
                   onScroll={syncScroll}
                   placeholder="校正したい記事テキストをここに貼り付けてください..."
-                  className="w-full p-4 min-h-[500px] text-base leading-relaxed resize-none border-0 focus:ring-0 focus:outline-none font-sans"
+                  className="w-full p-4 min-h-[500px] text-base leading-relaxed resize-none border-0 focus:ring-0 focus:outline-none font-sans text-gray-900"
                 />
               )}
             </div>
